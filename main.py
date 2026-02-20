@@ -8,7 +8,7 @@ def check_image_metadata(image_path):
         exif_data = image._getexif()
 
         if not exif_data:
-            print("Метаданные не найдены.")
+            print(" Метаданные не найдены.")
             return
 
         print("\nМетаданные изображения:\n")
